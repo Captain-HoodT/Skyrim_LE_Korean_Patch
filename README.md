@@ -1,6 +1,6 @@
 # 스카이림 LE 한글패치 (Skyrim Legendary Edition Korean Patch)
 
-https://github.com/servaltullius/Skyrim_Translator_v6의 번역물을 활용한 LE용 번역입니다.
+[Korean Skyrim Localization](https://github.com/servaltullius/Skyrim_Translator_v6)의 번역물을 활용한 LE용 번역입니다.
 
 The Elder Scrolls V: Skyrim — Legendary Edition (2011, 32비트, PC)용 한국어 패치입니다.
 
@@ -24,5 +24,5 @@ The Elder Scrolls V: Skyrim — Legendary Edition (2011, 32비트, PC)용 한국
 - 대응하는 번역이 없는 문자열은 원문(영어) 그대로 두었습니다.
 
 ## 라이선스 / 크레딧
-- 원본 SE/AE 한글패치: https://github.com/servaltullius/Skyrim_Translator_v6 — GPL-3.0
+- 원본 SE/AE 한글패치: [Korean Skyrim Localization](https://github.com/servaltullius/Skyrim_Translator_v6) — GPL-3.0
 - 라이선스: GPL-3.0 (`LICENSE` 참조)

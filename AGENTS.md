@@ -11,15 +11,15 @@
 - SE/AE 한글패치(최신 베타)의 **`interface/` + `strings/`**를 LE 원문/SE 원문 대조로 LE 형식에 맞게 호환 변환해 **LE용 한글패치**를 만든다.
 - 결과물은 `dist/` 폴더에 넣는다. **이상적인 완성형: `dist/` 안에 `interface/` 와 `strings/` 폴더만 있어야 한다.**
 - 그 두 폴더를 GitHub에 올리고, **그 두 폴더만 압축해 릴리즈**한다.
-- 릴리즈에는 기준 베타 링크와 함께 "https://github.com/servaltullius/Skyrim_Translator_v6의 번역물을 활용한 LE용 번역입니다." 문구가 들어간다.
+- 릴리즈에는 기준 베타 링크와 함께 "[Korean Skyrim Localization](https://github.com/servaltullius/Skyrim_Translator_v6)의 번역물을 활용한 LE용 번역입니다." 문구가 들어간다.
 
 ---
 
 ## 2. 입력물과 출처 (Sources)
 
 ### 2.1 SE/AE 한글패치 — 유일한 한국어 텍스트 출처
-- 저장소: https://github.com/servaltullius/Skyrim_Translator_v6
-- 릴리즈: https://github.com/servaltullius/Skyrim_Translator_v6/releases — 여기서 최신 `kopatch-*` 릴리즈(zip 자산)를 받는다. (이 리포지토리의 기준 스냅샷은 Releases 참고)
+- 저장소: [Skyrim_Translator_v6](https://github.com/servaltullius/Skyrim_Translator_v6)
+- 릴리즈: [Releases](https://github.com/servaltullius/Skyrim_Translator_v6/releases) — 여기서 최신 `kopatch-*` 릴리즈(zip 자산)를 받는다. (이 리포지토리의 기준 스냅샷은 Releases 참고)
 - 압축 안에서 **`01-main/Interface/` 와 `01-main/strings/` 폴더만** 사용한다.
   - 압축 안 구조: `01-main/`(Interface: fontconfig.txt, fonts_en.swf, translate_english.txt / strings: 여러 파일 — Skyrim, Update, Dawnguard, HearthFires, Dragonborn, _resourcepack + cc* 다수), `03-USSEP/`, `04-USCCCP/`, `fomod/`
 - **무시할 것**: FOMOD(모드매니저 설치 스크립트), USSEP/USCCCP 등 비공식 패치용 한글패치, 그 밖의 모든 부가물. 결과물에 절대 포함하지 않는다.
@@ -49,7 +49,7 @@
 - **R7. 빌드용 파이썬 스크립트/도구를 리포지토리에 커밋하지 않는다.** 스크립트는 빌드 수단일 뿐이며 저장소 밖(임시 폴더)에서만 쓴다.
 - **R8. 리포지토리 구성은 `interface/`, `strings/`, `README.md`, `AGENTS.md` (+ 꼭 필요한 최소 파일만, 예: LICENSE).** 그 외 금지.
 - **R9. 출처 표기 필수**: README와 릴리즈 설명에 아래 문구 + 원본 프로젝트 링크:
-  > "https://github.com/servaltullius/Skyrim_Translator_v6의 번역물을 활용한 LE용 번역입니다."
+  > "[Korean Skyrim Localization](https://github.com/servaltullius/Skyrim_Translator_v6)의 번역물을 활용한 LE용 번역입니다."
 - **R10. 기준 베타는 스냅샷이다.** 완성으로 취급하지 말 것. 새 베타가 나오면 갱신 절차(§7)를 따른다.
 
 ---
