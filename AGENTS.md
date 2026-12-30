@@ -2,7 +2,7 @@
 
 > 이 문서는 이 프로젝트를 이어받는 **LLM/에이전트**를 위한 안내서다.
 > 목적: **SE/AE용 한글패치(Korean Skyrim Localization)를 LE(The Elder Scrolls V: Skyrim, 2011, 32비트)용 한글패치로 변환**하여 GitHub에 배포하는 것.
-> **현재 기준 스냅샷: `kopatch-26.10.16-beta40`** — 이건 끝이 아니다. beta 41, 42 … 계속 나온다. 이 문서는 새 베타가 나왔을 때 **바로 재빌드할 수 있도록** 남겨진다.
+> 이 리포지토리는 `servaltullius/Skyrim_Translator_v6`의 **`kopatch-*` 베타 스냅샷**을 기준으로 만들어져 있다 (기준 베타는 Releases 참고). 베타는 계속 나온다. 이 문서는 새 베타가 나왔을 때 **바로 재빌드할 수 있도록** 남겨진다.
 
 ---
 
@@ -11,7 +11,7 @@
 - SE/AE 한글패치(최신 베타)의 **`interface/` + `strings/`**를 LE 원문/SE 원문 대조로 LE 형식에 맞게 호환 변환해 **LE용 한글패치**를 만든다.
 - 결과물은 `dist/` 폴더에 넣는다. **이상적인 완성형: `dist/` 안에 `interface/` 와 `strings/` 폴더만 있어야 한다.**
 - 그 두 폴더를 GitHub에 올리고, **그 두 폴더만 압축해 릴리즈**한다.
-- 릴리즈에는 베타 40 링크와 함께 "이 한글패치는 [링크]의 한글패치를 이용하여 만든 LE용 한글패치입니다" 문구가 들어간다.
+- 릴리즈에는 기준 베타 링크와 함께 "https://github.com/servaltullius/Skyrim_Translator_v6의 번역물을 활용한 LE용 번역입니다." 문구가 들어간다.
 
 ---
 
@@ -19,12 +19,9 @@
 
 ### 2.1 SE/AE 한글패치 — 유일한 한국어 텍스트 출처
 - 저장소: https://github.com/servaltullius/Skyrim_Translator_v6
-- 기준 릴리즈: `kopatch-26.10.16-beta40`
-  - 릴리즈 페이지: https://github.com/servaltullius/Skyrim_Translator_v6/releases#release-kopatch-26.10.16-beta40
-  - 자산: `Skyrim-Korean-Patch-26.10.16-beta40.zip`
-  - 다운로드: https://github.com/servaltullius/Skyrim_Translator_v6/releases/download/kopatch-26.10.16-beta40/Skyrim-Korean-Patch-26.10.16-beta40.zip
+- 릴리즈: https://github.com/servaltullius/Skyrim_Translator_v6/releases — 여기서 최신 `kopatch-*` 릴리즈(zip 자산)를 받는다. (이 리포지토리의 기준 스냅샷은 Releases 참고)
 - 압축 안에서 **`01-main/Interface/` 와 `01-main/strings/` 폴더만** 사용한다.
-  - 압축 안 구조: `01-main/`(Interface: fontconfig.txt, fonts_en.swf, translate_english.txt / strings: 240개 파일 — Skyrim, Update, Dawnguard, HearthFires, Dragonborn, _resourcepack + cc* 다수), `03-USSEP/`, `04-USCCCP/`, `fomod/`
+  - 압축 안 구조: `01-main/`(Interface: fontconfig.txt, fonts_en.swf, translate_english.txt / strings: 여러 파일 — Skyrim, Update, Dawnguard, HearthFires, Dragonborn, _resourcepack + cc* 다수), `03-USSEP/`, `04-USCCCP/`, `fomod/`
 - **무시할 것**: FOMOD(모드매니저 설치 스크립트), USSEP/USCCCP 등 비공식 패치용 한글패치, 그 밖의 모든 부가물. 결과물에 절대 포함하지 않는다.
 
 ### 2.2 LE 원문 (영어 게임 파일)
@@ -51,9 +48,9 @@
 - **R6. 원문은 인터넷에서 구한다.**
 - **R7. 빌드용 파이썬 스크립트/도구를 리포지토리에 커밋하지 않는다.** 스크립트는 빌드 수단일 뿐이며 저장소 밖(임시 폴더)에서만 쓴다.
 - **R8. 리포지토리 구성은 `interface/`, `strings/`, `README.md`, `AGENTS.md` (+ 꼭 필요한 최소 파일만, 예: LICENSE).** 그 외 금지.
-- **R9. 출처 표기 필수**: README와 릴리즈 설명에 아래 문구 + 베타 40 링크:
-  > "이 한글패치는 [Korean Skyrim Localization (kopatch-26.10.16-beta40)](https://github.com/servaltullius/Skyrim_Translator_v6/releases#release-kopatch-26.10.16-beta40) 한글패치를 이용하여 만든 LE용 한글패치입니다."
-- **R10. 기준 베타는 스냅샷이다.** beta 40을 최종/완성으로 취급하지 말 것. 새 베타가 나오면 갱신 절차(§7)를 따른다.
+- **R9. 출처 표기 필수**: README와 릴리즈 설명에 아래 문구 + 원본 프로젝트 링크:
+  > "https://github.com/servaltullius/Skyrim_Translator_v6의 번역물을 활용한 LE용 번역입니다."
+- **R10. 기준 베타는 스냅샷이다.** 완성으로 취급하지 말 것. 새 베타가 나오면 갱신 절차(§7)를 따른다.
 
 ---
 
@@ -73,7 +70,7 @@
 
 ## 5. 빌드 절차 (파이프라인)
 
-> **교차검증**: 원문 2종(LE 원문·SE 원문) + 번역물 2종(SE/AE 베타 40 · LE 구 한글패치)을 대조해 매칭과 번역을 검증한다. 대부분의 번역은 이 교차검증으로 만들 수 있다. 안 되는 부분은 LE 원문 유지(§5-4). LE 구 한글패치의 번역 텍스트는 결과물에 쓰지 않는다(구조 참고만).
+> **교차검증**: 원문 2종(LE 원문·SE 원문) + 번역물 2종(SE/AE 최신 베타 · LE 구 한글패치)을 대조해 매칭과 번역을 검증한다. 대부분의 번역은 이 교차검증으로 만들 수 있다. 안 되는 부분은 LE 원문 유지(§5-4). LE 구 한글패치의 번역 텍스트는 결과물에 쓰지 않는다(구조 참고만).
 
 0. **준비**: 기준 베타 zip 다운로드·해제 / LE 원문·SE 원문 확보(인터넷) / LE 구패치 구조 확인.
 1. **원문 파싱**
@@ -126,7 +123,7 @@
 5. **문서·메타 갱신**: README/AGENTS의 "기준 베타" 표기, 릴리즈의 링크/출처 문구를 새 베타로 교체. (예: beta 100 기준이면 링크·태그·zip 이름 모두 100으로)
 6. 릴리즈 재생성 (`interface`+`strings` 두 폴더만 압축).
 
-> 핵심: 이 절차는 "beta 40 전용 일회성 작업"이 아니라 **모든 베타에 재적용 가능한 파이프라인**이어야 한다.
+> 핵심: 이 절차는 "특정 베타 전용 일회성 작업"이 아니라 **모든 베타에 재적용 가능한 파이프라인**이어야 한다.
 
 ---
 

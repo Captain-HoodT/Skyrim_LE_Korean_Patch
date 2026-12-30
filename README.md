@@ -1,6 +1,6 @@
 # 스카이림 LE 한글패치 (Skyrim Legendary Edition Korean Patch)
 
-이 한글패치는 [Korean Skyrim Localization](https://github.com/servaltullius/Skyrim_Translator_v6) 한글패치를 이용하여 만든 LE용 한글패치입니다.
+https://github.com/servaltullius/Skyrim_Translator_v6의 번역물을 활용한 LE용 번역입니다.
 
 The Elder Scrolls V: Skyrim — Legendary Edition (2011, 32비트, PC)용 한국어 패치입니다.
 
