@@ -1,12 +1,11 @@
 # 스카이림 LE 한글패치 (Skyrim Legendary Edition Korean Patch)
 
-이 한글패치는 [Korean Skyrim Localization (kopatch-26.10.16-beta40)](https://github.com/servaltullius/Skyrim_Translator_v6/releases#release-kopatch-26.10.16-beta40) 한글패치를 이용하여 만든 LE용 한글패치입니다.
+이 한글패치는 [Korean Skyrim Localization](https://github.com/servaltullius/Skyrim_Translator_v6) 한글패치를 이용하여 만든 LE용 한글패치입니다.
 
 The Elder Scrolls V: Skyrim — Legendary Edition (2011, 32비트, PC)용 한국어 패치입니다.
 
-## 기준
-- SE/AE 한글패치 `kopatch-26.10.16-beta40` — https://github.com/servaltullius/Skyrim_Translator_v6
-- LE 원문·SE 원문(영어)과 대조하여 변환
+## 원본
+- [Korean Skyrim Localization (Skyrim_Translator_v6)](https://github.com/servaltullius/Skyrim_Translator_v6)
 
 ## 구성
 - `interface/`
@@ -21,7 +20,7 @@ The Elder Scrolls V: Skyrim — Legendary Edition (2011, 32비트, PC)용 한국
 (기존 파일 백업을 권장합니다.)
 
 ## 참고
-- 번역은 SE/AE 한글패치(`kopatch-26.10.16-beta40`)의 번역을 사용했습니다.
+- 번역은 SE/AE 한글패치의 번역을 사용했습니다.
 - 대응하는 번역이 없는 문자열은 원문(영어) 그대로 두었습니다.
 
 ## 라이선스 / 크레딧
